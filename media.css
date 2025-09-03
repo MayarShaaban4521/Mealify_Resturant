@@ -1,0 +1,283 @@
+@media (max-width: 1200px) {
+  .menu-icon {
+    display: block;
+    position: absolute;
+    right: 3.5rem;
+  }
+  .moon{
+    display: block;
+  }
+  .nav-links {
+    position: fixed;
+    top: 50px;
+    right: -250px;
+    width: 250px;
+    height: 100%;
+    background-color: white;
+    flex-direction: column;
+    padding: 0.5625rem 3.5rem;
+    gap: 30px;
+    transition: right 0.3s ease;
+    z-index: 999;
+  }
+  .underline:hover::after {
+    width: 0%;
+  }
+  .nav-links a::after {
+    height: 0;
+  }
+  #menu-toggle:checked ~ .nav-links {
+    right: 0;
+  }
+  #menu-toggle:checked ~ .close-btn {
+    display: block;
+  }
+
+  .chefs {
+    padding: 0.5625rem 0.5rem;
+  }
+  .card {
+    min-width: 287.55px;
+    margin: 1%;
+  }
+  .gallery {
+    padding: 0.5625rem 0.5rem;
+  }
+  .footer {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .footer .about {
+    width: 50%;
+  }
+  footer .contact-details {
+    order: 2;
+    width: 50%;
+  }
+  footer .subscribe {
+    order: 3;
+  }
+  .social-links {
+    display: flex;
+    justify-content: space-around;
+    padding: 0;
+  }
+  .social-links li a {
+    font-size: 26px;
+  }
+}
+@media (max-width: 992px) {
+  .nav {
+    padding: 0.5625rem 5.5rem;
+  }
+  .menu-icon {
+    display: block;
+    position: absolute;
+    right: 5.5rem;
+  }
+  .container {
+    width: 100%;
+    height: fit-content;
+    background-color: #eeeeee;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column-reverse;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+  }
+  .content {
+    width: 100%;
+    text-align: center;
+  }
+  .content p {
+    padding: 20px;
+  }
+  .buttons {
+    display: flex;
+    justify-content: center;
+  }
+  .hero-image {
+    width: 90%;
+    box-shadow: 0px 0px 20px 8px rgba(0, 0, 0, 0.3);
+    border-radius: 50%;
+    margin-top: 160px;
+  }
+  .hero-image img {
+    width: 100%;
+    display: block;
+  }
+  .book {
+    border-radius: 100vh;
+  }
+  .chefs {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    justify-content: center;
+    padding: 0.5625rem 0.5rem;
+    gap: 20px;
+  }
+  .card {
+    width: 40%;
+    min-width: 299.55px;
+    min-height: 523.21px;
+  }
+  .chef-3 {
+    margin-left: 8%;
+    margin-right: auto;
+  }
+  .image-container {
+    columns: 2 100px;
+    padding: 0.5625rem 5.5rem;
+    gap: 20px;
+  }
+  .input-group {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
+@media screen and (max-width: 768px) {
+  .nav {
+    padding: 0.5625rem 3.5rem;
+  }
+  .menu-icon {
+    display: block;
+    position: absolute;
+    right: 3.5rem;
+  }
+  .chefs {
+    width: 100%;
+    padding: 0.5625rem 3rem;
+    gap: 1.25rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  }
+  .card {
+    width: 90%;
+    margin: 20px;
+    min-height: 550px;
+  }
+  .chef-3 {
+    margin: 20px auto;
+  }
+  .image-container {
+    padding: 0.5625rem 3rem;
+    columns: 1 250px;
+    gap: 1.25rem;
+  }
+  iframe {
+    padding: 0.5625rem 3rem;
+    width: 100%;
+  }
+  .details {
+    padding: 0.5625rem 3rem;
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+  }
+  form {
+    padding: 0.5625rem 3rem;
+  }
+  .footer {
+    padding: 0.5625rem 3rem;
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+  .footer .about {
+    width: 100%;
+  }
+  footer .contact-details {
+    width: 100%;
+  }
+  footer .subscribe {
+    order: 2;
+    width: 100%;
+  }
+}
+@media (max-width: 576px) {
+  .nav {
+    padding: 0.5625rem 2rem;
+  }
+  .menu-icon {
+    right: 2rem;
+  }
+  .container {
+    padding-inline: 15px;
+  }
+  .chefs {
+    width: 90%;
+    justify-items: center;
+    align-items: center;
+    padding: 0.5625rem;
+  }
+  .card {
+    width: 100%;
+    gap: 1.875rem;
+  }
+  .sec4 {
+    width: 90%;
+    margin: auto;
+  }
+  .image-container {
+    padding: 0.5625rem;
+    columns: 1 250px;
+    gap: 1.25rem;
+  }
+  iframe {
+    padding: 0.5625rem;
+    width: 100%;
+  }
+  .details {
+    padding: 0.5625rem;
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+  }
+  form {
+    width: 100%;
+    margin: auto;
+    padding: 0.5625rem;
+  }
+  .footer {
+    padding: 0.5625rem 2rem;
+    padding-top: 15px;
+  }
+  .quick-links ul {
+    padding: 1rem;
+  }
+  .subscribe {
+    width: 100%;
+    padding: 0rem;
+  }
+  .subscribe-group {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+  .subscribe-group .main-btn {
+    padding: 0.7rem;
+  }
+  .main-btn i {
+    font-size: 18px;
+  }
+  .main-btn a {
+    font-size: 16px;
+  }
+  .contact-details {
+    width: 100%;
+    padding: 0rem;
+  }
+}
+@media (max-width: 420px) {
+  .menu-icon {
+    right: 1rem;
+  }
+  .buttons {
+    display: flex;
+    flex-direction: column;
+  }
+  .footer {
+    padding: 0.5625rem 1rem;
+  }
+}
